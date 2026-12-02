@@ -9,8 +9,8 @@ export default async function ContactPage() {
       <h1 className='text-2xl font-semibold'>{t.navContact}</h1>
       <p className='mt-3'>
         {lang === 'tr'
-          ? 'Bu konuda bir form yok. info@yalinli.org adresine e-posta atabilirsiniz.'
-          : 'There is no form for this. You can email info@yalinli.org.'}
+          ? 'burak.altintas＠yahoo.com.tr adresine e-posta atabilirsiniz.'
+          : 'You can email burak.altintas＠yahoo.com.tr.'}
       </p>
       <p className='mt-3 text-muted-foreground'>
         {lang === 'tr' ? 'Veri sorumlusu: Burak Altıntaş' : 'Data controller: Burak Altıntaş'}

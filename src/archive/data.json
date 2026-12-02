@@ -1,0 +1,274 @@
+{
+ "entries": [
+  {
+   "id": "07a22202-9e1a-4fbc-aacd-69570c60a3a5",
+   "type": "problem",
+   "category": "infrastructure",
+   "status": "approved",
+   "title": "Elektrik Kesinti Raporu | 30 Nisan 2026 - 9 Ağustos 2026",
+   "description": "Yalınlı’da 102 günde 25 ayrı elektrik kesintisi olayı yaşandı.\n\n30 Nisan–9 Ağustos arasındaki kayıtlara göre 22 farklı günde en az bir kez elektrik kesildi. Bu, ortalama 4,1 günde bir kesinti olayı anlamına geliyor.\n\nMevcut sıklık yıllık ölçeğe taşındığında Yalınlı için yaklaşık 89–92 kesinti olayı ve 130–145 saat kesinti öngörülüyor.\n\nKarşılaştırma için raporda kullandığımız AEDAŞ bölge ortalaması yaklaşık yılda 2,5–3,5 kesinti ve 7–9 saat seviyesinde.\n\nVeriler; Yalınlı.org kayıtları, AEDAŞ bildirimleri ve planlı kesinti duyurularının tekilleştirilmesiyle hazırlanmıştır.",
+   "descriptionPreview": "Yalınlı’da 102 günde 25 ayrı elektrik kesintisi olayı yaşandı.\n\n30 Nisan–9 Ağustos arasındaki kayıtlara göre 22 farklı günde en az bir kez elektrik kesildi. Bu, ortalama 4,1 günde bir kesinti olayı anlamına geliyor.\n\nMevcut sıklık yıllık ölçeğe taşındığında Yalınlı için yaklaşık ",
+   "authorDisplay": "Burak Altıntaş",
+   "createdAt": "2026-08-17T07:50:26.090422Z",
+   "imageUrls": [
+    "/media/9a319359c9dab4af123c.jpg"
+   ],
+   "comments": []
+  },
+  {
+   "id": "5d4e355d-b93e-4086-a0ef-b8a70046a513",
+   "type": "problem",
+   "category": "infrastructure",
+   "status": "approved",
+   "title": "Yine uzun süreli elektrik kesintisi",
+   "description": "13 ağustos için yine uzun süreli elektrik kesintisi",
+   "descriptionPreview": "13 ağustos için yine uzun süreli elektrik kesintisi",
+   "authorDisplay": "Anonim Kullanıcı 11.08.2026 17:18",
+   "createdAt": "2026-08-11T17:18:34.991975Z",
+   "imageUrls": [
+    "/media/44c0fd19544098f89557.jpg"
+   ],
+   "comments": [
+    {
+     "id": "82760ff9-c46e-48a7-805b-39350348cc71",
+     "body": "X’te her gün yazıyorum.enerji bakanlığına ve beştepyi etiketleyerek şikat ediyoyet ediyorum. Hee gün yaparsak bir nebze türkiyede sesimizi duyururuz",
+     "authorDisplay": "Mertcan",
+     "createdAt": "2026-08-11T17:20:47.8219Z"
+    },
+    {
+     "id": "1e7ed97f-2a0c-4968-bad3-340a7a3a0831",
+     "body": "elektrik şirketinden arayıp yılsonuna kadar bağlı olduğumuz trafonun değişeceği bilgisi verildi.",
+     "authorDisplay": "Burak",
+     "createdAt": "2026-08-17T07:45:27.831882Z"
+    }
+   ]
+  },
+  {
+   "id": "5e8e77a8-12b5-478d-ae2a-49cfb6af51d8",
+   "type": "problem",
+   "category": "infrastructure",
+   "status": "approved",
+   "title": "9 ağustos 3 kere elektrik kesintisi",
+   "description": "Saat 18 itibariyle 3 kere kesinti yaşadık",
+   "descriptionPreview": "Saat 18 itibariyle 3 kere kesinti yaşadık",
+   "authorDisplay": "Anonim Kullanıcı 09.08.2026 15:10",
+   "createdAt": "2026-08-09T15:10:20.512047Z",
+   "imageUrls": [],
+   "comments": []
+  },
+  {
+   "id": "25242caf-87fd-4a0a-9956-e73032ac0b92",
+   "type": "problem",
+   "category": "infrastructure",
+   "status": "approved",
+   "title": "9 ağustos 2. elektrik kesintisi",
+   "description": "Şu an 9 ağustos saat 13:30 ve 2. kez elektrik kesildi",
+   "descriptionPreview": "Şu an 9 ağustos saat 13:30 ve 2. kez elektrik kesildi",
+   "authorDisplay": "Anonim Kullanıcı 09.08.2026 10:31",
+   "createdAt": "2026-08-09T10:31:48.358728Z",
+   "imageUrls": [],
+   "comments": []
+  },
+  {
+   "id": "0c59879d-98d3-4c60-b942-eae95510948a",
+   "type": "problem",
+   "category": "infrastructure",
+   "status": "approved",
+   "title": "Yine elektrik kesintisi",
+   "description": "Cuma günü 8 saat elektrik kesildikten sonra pazar günü öğle 12 gibi yine kesildi.",
+   "descriptionPreview": "Cuma günü 8 saat elektrik kesildikten sonra pazar günü öğle 12 gibi yine kesildi.",
+   "authorDisplay": "Anonim Kullanıcı 09.08.2026 09:33",
+   "createdAt": "2026-08-09T09:33:47.675616Z",
+   "imageUrls": [
+    "/media/ed9ec0ec851148b79525.png"
+   ],
+   "comments": []
+  },
+  {
+   "id": "b01d129a-c248-4abd-99de-65884db4ddb0",
+   "type": "problem",
+   "category": "infrastructure",
+   "status": "approved",
+   "title": "7 Ağustos 8 saat elektrik kesintisi",
+   "description": "Planlı bakım dediler ama 16’da gelmesi gereken elektrik 17’de geldi. Her hafta en az 7-8 saat elektrik kesintisi var.",
+   "descriptionPreview": "Planlı bakım dediler ama 16’da gelmesi gereken elektrik 17’de geldi. Her hafta en az 7-8 saat elektrik kesintisi var.",
+   "authorDisplay": "Anonim Kullanıcı 07.08.2026 15:04",
+   "createdAt": "2026-08-07T15:04:23.188112Z",
+   "imageUrls": [
+    "/media/3fa079ddb1dc18011606.png",
+    "/media/dc22d89b3267482fb001.png"
+   ],
+   "comments": []
+  },
+  {
+   "id": "b146eee0-af70-4060-98f9-038020c13086",
+   "type": "problem",
+   "category": "infrastructure",
+   "status": "approved",
+   "title": "Düzenli uzun elektrik kesintileri yine başladı",
+   "description": "Uzun süredir neredeyse tüm günü kapsayan düzenli/planlı elektrik kesintileri yine başladı. Her hafta 6-7 saat planlı elektrik kesintileri mesajları geliyor. Ama iyileştirme olmuyor maalesef. Yine plansız kesintiler de yaşanıyor.",
+   "descriptionPreview": "Uzun süredir neredeyse tüm günü kapsayan düzenli/planlı elektrik kesintileri yine başladı. Her hafta 6-7 saat planlı elektrik kesintileri mesajları geliyor. Ama iyileştirme olmuyor maalesef. Yine plansız kesintiler de yaşanıyor.",
+   "authorDisplay": "Burak Altıntaş",
+   "createdAt": "2026-08-04T13:51:54.685561Z",
+   "imageUrls": [
+    "/media/d01f2e9a86f64da7fe66.png"
+   ],
+   "comments": []
+  },
+  {
+   "id": "63b5f8f2-6ff0-4eb6-a6e1-507e71f41845",
+   "type": "problem",
+   "category": "infrastructure",
+   "status": "approved",
+   "title": "Son 2 Aydaki Elektrik Kesintileri",
+   "description": "Akdeniz Elektrik Dağıtım A.Ş. tarafından gönderilen bilgilendirme mesajlarına göre Yalınlı Mahallesi’nde son dönemde aşağıdaki tarihlerde elektrik kesintileri yaşanmıştır:\n\n30 Nisan, 2 Mayıs, 5 Mayıs, 9 Mayıs, 10 Mayıs, 13 Mayıs, 17 Mayıs, 20 Mayıs, 2 Haziran, 6 Haziran, 14 Haziran, 20 Haziran, 24 Haziran.\n\n30 Nisan–24 Haziran arasındaki 56 günlük dönemde 13 ayrı kesinti günü bulunmaktadır. Bu, ortalama olarak yaklaşık 4–5 günde bir elektrik kesintisi yaşandığını göstermektedir.\n\nKesinti günleri incelendiğinde, kesintilerin özellikle Cumartesi, Pazar ve Çarşamba günlerinde yoğunlaştığı görülmektedir. 13 kesintinin 10’u bu üç güne denk gelmektedir. Bu dağılım, kesintilerin tamamen rastgele gelişen münferit arızalar olmaktan ziyade, belirli bir bakım/onarım düzeni, tekrar eden altyapı sorunu veya aynı hat/trafo bölgesine bağlı kronik bir problemle ilişkili olabileceğini düşündürmektedir.\n\nBu nedenle Yalınlı Mahallesi’nde yaşanan elektrik kesintilerinin yalnızca tekil arıza bildirimleri olarak değil, süreklilik gösteren bir altyapı ve hizmet kalitesi sorunu olarak değerlendirilmesi gerekmektedir.",
+   "descriptionPreview": "Akdeniz Elektrik Dağıtım A.Ş. tarafından gönderilen bilgilendirme mesajlarına göre Yalınlı Mahallesi’nde son dönemde aşağıdaki tarihlerde elektrik kesintileri yaşanmıştır:\n\n30 Nisan, 2 Mayıs, 5 Mayıs, 9 Mayıs, 10 Mayıs, 13 Mayıs, 17 Mayıs, 20 Mayıs, 2 Haziran, 6 Haziran, 14 Hazir",
+   "authorDisplay": "Burak Altıntaş",
+   "createdAt": "2026-06-29T11:43:23.379877Z",
+   "imageUrls": [],
+   "comments": []
+  },
+  {
+   "id": "83304bf8-e751-477a-befc-c620bd6a57f0",
+   "type": "beauty",
+   "category": "infrastructure",
+   "status": "approved",
+   "title": "Kanalizasyon Çalışmaları Başladı",
+   "description": "Asat tarafından kanalizasyon çalışmaları başladı. Bu iyi bir gelişme tabii ama yollar bir süre bozuk olacaktır.",
+   "descriptionPreview": "Asat tarafından kanalizasyon çalışmaları başladı. Bu iyi bir gelişme tabii ama yollar bir süre bozuk olacaktır.",
+   "authorDisplay": "Burak Altıntaş",
+   "createdAt": "2026-06-29T11:02:27.933633Z",
+   "imageUrls": [],
+   "comments": []
+  },
+  {
+   "id": "f95103b2-fbf1-4951-ae11-64799ede2c8b",
+   "type": "request",
+   "category": "infrastructure",
+   "status": "approved",
+   "title": "Doğalgaz Altyapısı",
+   "description": "Atalanı caddesindeki doğalgaz çalışmasının yönü mahallemize doğru döndü. Umarız kışa kadar doğalgaz altyapısı mahallemizde sorunsuzca tamamlanır.",
+   "descriptionPreview": "Atalanı caddesindeki doğalgaz çalışmasının yönü mahallemize doğru döndü. Umarız kışa kadar doğalgaz altyapısı mahallemizde sorunsuzca tamamlanır.",
+   "authorDisplay": "Burak Altıntaş",
+   "createdAt": "2026-06-10T06:12:37.870373Z",
+   "imageUrls": [
+    "/media/1b5c7d778f5f49bf75d3.jpg"
+   ],
+   "comments": []
+  },
+  {
+   "id": "3affc502-8a03-4752-80e9-c2706442653f",
+   "type": "problem",
+   "category": "cleaning",
+   "status": "approved",
+   "title": "İlaçlama sorunu",
+   "description": "Yine zamanında ilaçlama yapılmadığı için sinek sorunları başladı.",
+   "descriptionPreview": "Yine zamanında ilaçlama yapılmadığı için sinek sorunları başladı.",
+   "authorDisplay": "Burak",
+   "createdAt": "2026-05-19T15:58:42.807025Z",
+   "imageUrls": [],
+   "comments": []
+  },
+  {
+   "id": "dafb0f54-10bc-4952-a706-0db8cb71d4e1",
+   "type": "problem",
+   "category": "infrastructure",
+   "status": "approved",
+   "title": "Bitmek bilmeyen elektrik kesintileri",
+   "description": "Yine neredeyse her gün elektrik kesintileri yaşanmaya başladı. Bütün kış boyunca altyapı çalışmaları gerekçesiyle günde 8 saate varan kesintiler yapıldı ama görüyoruz ki yapılan çalışmalar hiçbir işe yaramamış!",
+   "descriptionPreview": "Yine neredeyse her gün elektrik kesintileri yaşanmaya başladı. Bütün kış boyunca altyapı çalışmaları gerekçesiyle günde 8 saate varan kesintiler yapıldı ama görüyoruz ki yapılan çalışmalar hiçbir işe yaramamış!",
+   "authorDisplay": "Azrasu Baki",
+   "createdAt": "2026-05-10T14:34:55.660798Z",
+   "imageUrls": [
+    "/media/43e872685d8af1e631ee.png"
+   ],
+   "comments": []
+  },
+  {
+   "id": "24d5d96d-e9bf-4c14-ba53-6ce4f91f4a89",
+   "type": "problem",
+   "category": "infrastructure",
+   "status": "approved",
+   "title": "Yeni Çamlık Sitesi Elektirik Kesintisi",
+   "description": "Düzenli olarak tekrar elektrik kesilmeye başladılar. Hep aynı bahane. Sorunları düzeltmeleri gerekiyor.",
+   "descriptionPreview": "Düzenli olarak tekrar elektrik kesilmeye başladılar. Hep aynı bahane. Sorunları düzeltmeleri gerekiyor.",
+   "authorDisplay": "Parvino",
+   "createdAt": "2026-05-10T14:31:11.276991Z",
+   "imageUrls": [
+    "/media/af80760d841207f9f5a9.jpg"
+   ],
+   "comments": [
+    {
+     "id": "d2b88259-b295-4630-8dad-4c33ed578d4a",
+     "body": "Bıktık",
+     "authorDisplay": "Anonim Kullanıcı 11.05.2026 17:18",
+     "createdAt": "2026-05-11T17:18:04.152162Z"
+    }
+   ]
+  },
+  {
+   "id": "9216b5c7-c2a9-4917-bd16-7d977fae9812",
+   "type": "problem",
+   "category": "transport",
+   "status": "approved",
+   "title": "Uysal caddesinde çok sayıda çukur var",
+   "description": "Uysal caddesi üzerindeki çukurlar araçların güvenli seyahat etmesini engelliyor. Gün geçtikçe çukurlar artıyor ve araçların yürüyen parçalarına ciddi zarar verebilir. Yağmur sonrası da gölcükşer ve çamur alanlar oluşuyor.",
+   "descriptionPreview": "Uysal caddesi üzerindeki çukurlar araçların güvenli seyahat etmesini engelliyor. Gün geçtikçe çukurlar artıyor ve araçların yürüyen parçalarına ciddi zarar verebilir. Yağmur sonrası da gölcükşer ve çamur alanlar oluşuyor.",
+   "authorDisplay": "Burak Altıntaş",
+   "createdAt": "2026-05-09T18:45:42.245738Z",
+   "imageUrls": [],
+   "comments": []
+  },
+  {
+   "id": "a3f989e0-4390-4c57-9de3-d8ea141a895f",
+   "type": "problem",
+   "category": "infrastructure",
+   "status": "approved",
+   "title": "Bugün 2 kez elektrik kesildi 09.05.2026",
+   "description": "Bugün gerçekleşen 2 kesintiyle birlikte 30 Nisan 2026’dan beri toplam 5 kez elektrik kesilmiş oldu.",
+   "descriptionPreview": "Bugün gerçekleşen 2 kesintiyle birlikte 30 Nisan 2026’dan beri toplam 5 kez elektrik kesilmiş oldu.",
+   "authorDisplay": "Burak Altıntaş",
+   "createdAt": "2026-05-09T18:40:40.814749Z",
+   "imageUrls": [
+    "/media/54bf3d0f34b6b15639cf.png"
+   ],
+   "comments": []
+  },
+  {
+   "id": "326ac691-3b08-42e9-b5f1-9ebfc46b35df",
+   "type": "problem",
+   "category": "infrastructure",
+   "status": "approved",
+   "title": "Elektrik Kesintileri",
+   "description": "Sürekli elektrik kesintisi yaşıyoruz. Yazın klima kullanımı arttığında daha büyük sorunlar olacak. bir an önce trafo/altyapı iyileştirmeleri yapılmalı.",
+   "descriptionPreview": "Sürekli elektrik kesintisi yaşıyoruz. Yazın klima kullanımı arttığında daha büyük sorunlar olacak. bir an önce trafo/altyapı iyileştirmeleri yapılmalı.",
+   "authorDisplay": "Burak Altıntaş",
+   "createdAt": "2026-05-06T11:22:17.765225Z",
+   "imageUrls": [
+    "/media/1effb52cb8a7b0a7d1ab.png"
+   ],
+   "comments": [
+    {
+     "id": "d402f9f4-478f-4e81-bc61-4915d14f1502",
+     "body": "Evet evden çalıştığımız için çok sorun yaşıyoruz.",
+     "authorDisplay": "Anonim Kullanıcı 06.05.2026 11:50",
+     "createdAt": "2026-05-06T11:50:21.211804Z"
+    }
+   ]
+  },
+  {
+   "id": "82a99a26-c2aa-4d9d-bcd3-c7779befe391",
+   "type": "problem",
+   "category": "infrastructure",
+   "status": "approved",
+   "title": "Yalınlı Park Aydınlatmaları Çalışmıyor",
+   "description": "Yalınlı parkı içindeki aydınlatmalar çalışmıyor",
+   "descriptionPreview": "Yalınlı parkı içindeki aydınlatmalar çalışmıyor",
+   "authorDisplay": "Anonim Kullanıcı 06.05.2026 10:16",
+   "createdAt": "2026-05-06T10:16:24.650318Z",
+   "imageUrls": [],
+   "comments": []
+  }
+ ],
+ "petitions": []
+}

@@ -2,6 +2,7 @@ import { dictionary } from '@/lib/i18n/dictionaries';
 import { ParkMark } from '@/components/brand/park-mark';
 import { Language } from '@/lib/types';
 import { ShellNav } from '@/components/shell-nav';
+import { CLOSURE_NOTICE } from '@/lib/archive';
 
 export async function PageShell({
   lang,
@@ -13,14 +14,20 @@ export async function PageShell({
   const t = dictionary[lang];
   const navLabels = {
     home: t.navHome,
-    submit: t.navSubmit,
     petitions: t.navPetitions,
     petitionsShort: t.navPetitionsShort,
     about: t.navAbout,
-    profile: t.navProfile,
   };
   return (
     <div className='flex min-h-screen flex-col bg-background text-foreground'>
+      <div
+        role='status'
+        className='bg-foreground text-background'
+      >
+        <p className='mx-auto max-w-6xl px-4 py-3 text-sm leading-6'>
+          {CLOSURE_NOTICE}
+        </p>
+      </div>
       <header className='sticky top-0 z-30 border-b border-border/80 bg-background/90 backdrop-blur'>
         <div className='mx-auto flex max-w-6xl items-center gap-3 px-4 py-4'>
           <div className='flex min-w-0 items-center gap-3'>

@@ -1,7 +1,3 @@
-import { cookies } from 'next/headers';
-import { headers } from 'next/headers';
-import { cache } from 'react';
-import { getAccessToken } from '@/lib/auth';
 import { Language } from '@/lib/types';
 
 export const DEFAULT_LANGUAGE: Language =
@@ -205,43 +201,7 @@ export const dictionary = {
 const API_BASE_VALUE = process.env.YALINLI_API_BASE_URL;
 const BFF_SECRET_VALUE = process.env.YALINLI_API_BFF_SECRET;
 
-export async function getProfileLanguage(
-  accessToken?: string,
-): Promise<Language | null> {
-  if (!accessToken || !API_BASE_VALUE || !BFF_SECRET_VALUE) return null;
-
-  try {
-    const res = await fetch(`${API_BASE_VALUE}/v1/me`, {
-      headers: {
-        Authorization: `Bearer ${accessToken}`,
-        'X-BFF-SECRET': BFF_SECRET_VALUE,
-      },
-      cache: 'no-store',
-    });
-
-    if (!res.ok) return null;
-    const me = await res.json();
-    return me?.preferredLanguage === 'en'
-      ? 'en'
-      : me?.preferredLanguage === 'tr'
-        ? 'tr'
-        : null;
-  } catch {
-    return null;
-  }
+// Arşiv sürümü statik ve tek dilli: her sayfa Türkçe üretilir.
+export async function getLanguage(): Promise<Language> {
+  return 'tr';
 }
-
-export const getLanguage = cache(
-  async function getLanguage(): Promise<Language> {
-    const profileLanguage = await getProfileLanguage(await getAccessToken());
-    if (profileLanguage) return profileLanguage;
-
-    const c = await cookies();
-    const lang = c.get('yalinli_lang')?.value;
-    if (lang === 'tr' || lang === 'en') return lang;
-
-    const acceptLanguage = (await headers()).get('accept-language') || '';
-    if (acceptLanguage.toLowerCase().startsWith('tr')) return 'tr';
-    return 'en';
-  },
-);

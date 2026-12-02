@@ -2,16 +2,14 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { CircleHelp, FileText, Home, ListChecks, User } from 'lucide-react';
+import { CircleHelp, Home, ListChecks } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 type NavLabels = {
   home: string;
-  submit: string;
   petitions: string;
   petitionsShort: string;
   about: string;
-  profile: string;
 };
 
 type ShellNavProps = {
@@ -34,13 +32,6 @@ const navItems: NavItem[] = [
     match: (pathname) => pathname === '/' || pathname.startsWith('/entries'),
   },
   {
-    key: 'submit',
-    href: '/submit',
-    icon: FileText,
-    match: (pathname) =>
-      pathname === '/submit' || pathname.startsWith('/submit/'),
-  },
-  {
     key: 'petitions',
     href: '/petitions',
     icon: ListChecks,
@@ -54,20 +45,7 @@ const navItems: NavItem[] = [
     match: (pathname) =>
       pathname === '/about' ||
       pathname.startsWith('/about/') ||
-      pathname === '/terms' ||
-      pathname === '/privacy' ||
       pathname === '/contact',
-  },
-  {
-    key: 'profile',
-    href: '/profile',
-    icon: User,
-    match: (pathname) =>
-      pathname === '/profile' ||
-      pathname.startsWith('/profile/') ||
-      pathname === '/login' ||
-      pathname === '/signup' ||
-      pathname === '/verify-code',
   },
 ];
 
@@ -81,7 +59,7 @@ export function ShellNav({ variant, labels }: ShellNavProps) {
         className='fixed bottom-0 left-0 right-0 z-30 border-t border-border/80 bg-background/95 p-2 backdrop-blur md:hidden'
         aria-label='Mobile'
       >
-        <div className='mx-auto grid max-w-md grid-cols-5 gap-2'>
+        <div className='mx-auto grid max-w-md grid-cols-3 gap-2'>
           {navItems.map((item) => {
             const isActive = item.match(pathname);
             const Icon = item.icon;

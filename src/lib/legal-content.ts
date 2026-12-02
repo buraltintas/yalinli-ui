@@ -63,7 +63,7 @@ Bu onay, nitelikli elektronik imza veya ıslak imza yerine geçmez. Platform üz
 
 ## 8. İçerik Kaldırma ve Şikayet Bildirimi
 
-İletişim adresi: info@yalinli.org
+İletişim adresi: burak.altintas＠yahoo.com.tr
 
 ## 9. E-posta Bildirimleri
 
@@ -79,7 +79,7 @@ yalinli.org, bu Kullanım Şartları'nı zaman zaman güncelleyebilir.
 
 ## 12. İletişim
 
-E-posta: info@yalinli.org
+E-posta: burak.altintas＠yahoo.com.tr
 
 Web sitesi: https://burak-altintas.com`,
     privacy: `# Gizlilik ve KVKK Aydınlatma Metni
@@ -92,7 +92,7 @@ Bu Gizlilik ve KVKK Aydınlatma Metni, yalinli.org platformunun hangi kişisel v
 
 Veri sorumlusu: Burak Altıntaş
 
-İletişim: info@yalinli.org
+İletişim: burak.altintas＠yahoo.com.tr
 
 Web sitesi: https://burak-altintas.com
 
@@ -126,7 +126,7 @@ Amaç için gerekli süre boyunca saklanır; sonra silinir, yok edilir veya anon
 
 ## 9. Kullanıcı Hakları
 
-Mevzuat kapsamındaki erişim, düzeltme, silme ve itiraz haklarınızı info@yalinli.org üzerinden kullanabilirsiniz.
+Mevzuat kapsamındaki erişim, düzeltme, silme ve itiraz haklarınızı burak.altintas＠yahoo.com.tr üzerinden kullanabilirsiniz.
 
 ## 10. Çerezler
 
@@ -146,7 +146,7 @@ Metin zaman zaman güncellenebilir.
 
 ## 14. İletişim
 
-E-posta: info@yalinli.org
+E-posta: burak.altintas＠yahoo.com.tr
 
 Web sitesi: https://burak-altintas.com`
   },
@@ -189,7 +189,7 @@ Electronic support through yalinli.org does not replace qualified e-signature or
 
 ## 8. Content Removal and Report Requests
 
-Contact: info@yalinli.org
+Contact: burak.altintas＠yahoo.com.tr
 
 ## 9. Email Notifications
 
@@ -205,7 +205,7 @@ Terms may be updated over time.
 
 ## 12. Contact
 
-Email: info@yalinli.org
+Email: burak.altintas＠yahoo.com.tr
 
 Website: https://burak-altintas.com`,
     privacy: `# Privacy Policy
@@ -218,7 +218,7 @@ This Privacy Policy explains which personal data yalinli.org processes and for w
 
 Data controller: Burak Altıntaş
 
-Contact: info@yalinli.org
+Contact: burak.altintas＠yahoo.com.tr
 
 Website: https://burak-altintas.com
 
@@ -252,7 +252,7 @@ Data is retained as long as needed, then deleted/destroyed/anonymized.
 
 ## 9. Your Rights
 
-You may request access, correction, deletion, and other rights via info@yalinli.org.
+You may request access, correction, deletion, and other rights via burak.altintas＠yahoo.com.tr.
 
 ## 10. Cookies
 
@@ -272,7 +272,7 @@ Policy may be updated over time.
 
 ## 14. Contact
 
-Email: info@yalinli.org
+Email: burak.altintas＠yahoo.com.tr
 
 Website: https://burak-altintas.com`
   }

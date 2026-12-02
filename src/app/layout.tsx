@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import { Toaster } from '@/components/ui/toaster';
 import { getLanguage } from '@/lib/i18n/dictionaries';
 import './globals.css';
 
@@ -39,7 +38,6 @@ export default async function RootLayout({
     <html lang={lang} suppressHydrationWarning>
       <body suppressHydrationWarning>
         {children}
-        <Toaster />
       </body>
     </html>
   );

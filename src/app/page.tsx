@@ -1,8 +1,7 @@
 import Link from 'next/link';
 import { getLanguage, dictionary } from '@/lib/i18n/dictionaries';
 import { PageShell } from '@/components/page-shell';
-import { api } from '@/lib/api/server-client';
-import { FeedRefresh } from '@/components/feed-refresh';
+import { entries } from '@/lib/archive';
 
 type RawFeedItem = {
   id?: string;
@@ -117,18 +116,14 @@ function formatFeedDate(value: string, lang: 'tr' | 'en') {
     year: 'numeric',
     hour: '2-digit',
     minute: '2-digit',
+    timeZone: 'Europe/Istanbul',
   }).format(date);
 }
 
 export default async function Home() {
   const lang = await getLanguage();
   const t = dictionary[lang];
-  const data = (await api.get('/v1/feed').catch(() => ({ items: [] }))) as {
-    items?: RawFeedItem[];
-  };
-  const items = (data.items || [])
-    .map(normalizeFeedItem)
-    .filter((item) => item.id);
+  const items = entries;
 
   return (
     <PageShell lang={lang}>
@@ -142,15 +137,8 @@ export default async function Home() {
               {t.feedSubtitle}
             </p>
           </div>
-          <FeedRefresh label={lang === 'tr' ? 'Yenile' : 'Refresh'} />
         </div>
         <div className='mt-4 flex flex-wrap gap-3'>
-          <Link
-            href='/submit'
-            className='inline-flex min-h-12 items-center justify-center rounded-xl bg-primary px-5 text-sm font-semibold leading-none text-primary-foreground shadow-sm hover:opacity-95'
-          >
-            {t.submit}
-          </Link>
           <Link
             href='/petitions'
             className='inline-flex min-h-12 items-center justify-center rounded-xl border border-border bg-card px-5 text-sm font-semibold leading-none hover:bg-muted'
@@ -203,7 +191,7 @@ export default async function Home() {
               <p className='mt-auto pt-3 text-xs text-muted-foreground'>
                 {[
                   createdAt,
-                  `${item.commentCount} ${lang === 'tr' ? 'yorum' : 'comments'}`,
+                  `${item.comments.length} ${lang === 'tr' ? 'yorum' : 'comments'}`,
                 ]
                   .filter(Boolean)
                   .join(' • ')}

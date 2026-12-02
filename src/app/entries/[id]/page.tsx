@@ -1,33 +1,21 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { MessageCircle, ShieldAlert } from 'lucide-react';
+import { MessageCircle } from 'lucide-react';
 
-import { CommentForm } from '@/components/forms/comment-form';
 import { PageShell } from '@/components/page-shell';
 import { getLanguage, dictionary } from '@/lib/i18n/dictionaries';
-import { api } from '@/lib/api/server-client';
+import { entries, findEntry } from '@/lib/archive';
 
-type Entry = {
-  id?: string;
-  title?: string;
-  description?: string;
-  type?: string;
-  category?: string;
-  status?: string;
-  authorDisplay?: string;
-  imageUrls?: string[];
-};
-
-type Comment = {
-  id?: string;
-  body?: string;
-  authorDisplay?: string;
-  createdAt?: string;
-};
 
 function truncateText(value: string, maxLength: number) {
   if (value.length <= maxLength) return value;
   return `${value.slice(0, maxLength - 1).trim()}…`;
+}
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return entries.map((entry) => ({ id: entry.id }));
 }
 
 export async function generateMetadata({
@@ -36,9 +24,7 @@ export async function generateMetadata({
   params: Promise<{ id: string }>;
 }): Promise<Metadata> {
   const { id } = await params;
-  const entry = await api
-    .get(`/v1/entries/${id}`)
-    .catch(() => null as Entry | null);
+  const entry = findEntry(id);
 
   if (!entry) {
     return {
@@ -103,12 +89,8 @@ export default async function EntryPage({
   const { id } = await params;
   const lang = await getLanguage();
   const t = dictionary[lang];
-  const [entry, comments] = await Promise.all([
-    api.get(`/v1/entries/${id}`).catch(() => null as Entry | null),
-    api
-      .get(`/v1/entries/${id}/comments`)
-      .catch(() => ({ items: [] as Comment[] })),
-  ]);
+  const entry = findEntry(id);
+  const comments = { items: entry?.comments ?? [] };
   const categoryLabel = entry?.category
     ? categoryLabels[lang][entry.category as keyof typeof categoryLabels.tr] ||
       entry.category
@@ -174,14 +156,6 @@ export default async function EntryPage({
         <p className='mt-5 whitespace-pre-wrap text-base leading-7'>
           {entry.description}
         </p>
-
-        <Link
-          href='/contact'
-          className='mt-6 inline-flex min-h-11 items-center gap-2 rounded-2xl border border-border bg-background px-4 text-sm font-bold text-foreground hover:bg-muted'
-        >
-          <ShieldAlert className='h-4 w-4' />
-          {t.report}
-        </Link>
       </article>
 
       <section className='mt-5 rounded-3xl border border-border bg-card p-5 shadow-sm md:p-7'>
@@ -193,11 +167,11 @@ export default async function EntryPage({
           {(comments.items || []).length === 0 ? (
             <p className='rounded-2xl bg-muted p-4 text-sm text-muted-foreground'>
               {lang === 'tr'
-                ? 'Henüz yorum yok. İlk yorumu sen yazabilirsin.'
-                : 'No comments yet. You can write the first one.'}
+                ? 'Bu paylaşıma yorum yazılmamış.'
+                : 'No comments were written on this post.'}
             </p>
           ) : null}
-          {(comments.items || []).map((comment: Comment) => (
+          {(comments.items || []).map((comment) => (
             <div
               key={comment.id}
               className='rounded-2xl border border-border bg-background p-4'
@@ -211,7 +185,6 @@ export default async function EntryPage({
             </div>
           ))}
         </div>
-        <CommentForm entryId={id} lang={lang} />
       </section>
     </PageShell>
   );

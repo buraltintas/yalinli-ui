@@ -1,21 +1,11 @@
-import Link from 'next/link';
 import { PageShell } from '@/components/page-shell';
 import { dictionary, getLanguage } from '@/lib/i18n/dictionaries';
-import { api } from '@/lib/api/server-client';
-
-type PetitionListItem = {
-  id: string;
-  title: string;
-  description: string;
-  signatureCount: number;
-};
+import { petitions } from '@/lib/archive';
 
 export default async function PetitionList() {
   const lang = await getLanguage();
   const t = dictionary[lang];
-  const data = await api
-    .get('/v1/petitions')
-    .catch(() => ({ items: [] as PetitionListItem[] }));
+  const data = { items: petitions };
   return (
     <PageShell lang={lang}>
       <section className='mb-4 rounded-2xl border border-border bg-card p-5 md:p-6'>
@@ -30,12 +20,6 @@ export default async function PetitionList() {
                 : 'Collective action requests for the neighborhood'}
             </p>
           </div>
-          <Link
-            href='/petitions/new'
-            className='rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground'
-          >
-            {t.startPetition}
-          </Link>
         </div>
       </section>
       {(data.items || []).length === 0 ? (
@@ -44,10 +28,9 @@ export default async function PetitionList() {
         </section>
       ) : null}
       <div className='grid gap-4 md:grid-cols-2'>
-        {(data.items || []).map((p: PetitionListItem) => (
-          <Link
+        {(data.items || []).map((p) => (
+          <div
             key={p.id}
-            href={`/petitions/${p.id}`}
             className='block rounded-2xl border border-border bg-card p-5 shadow-sm transition-transform hover:-translate-y-0.5'
           >
             <h2 className='text-lg font-semibold tracking-tight'>{p.title}</h2>
@@ -57,7 +40,7 @@ export default async function PetitionList() {
             <div className='mt-4 inline-flex rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary'>
               {p.signatureCount} {lang === 'tr' ? 'imza' : 'signatures'}
             </div>
-          </Link>
+          </div>
         ))}
       </div>
     </PageShell>
