@@ -1,5 +1,21 @@
 # yalinli-ui
 
+Yalınlı Mahallesi (Döşemealtı, Antalya) için kurulan mahalle platformunun ön yüzü. Proje Aralık 2026'da durduruldu; [yalinli.org](https://yalinli.org) artık salt okunur bir arşiv.
+
+## Şu anki hâli: statik arşiv
+
+- Gönderiler ve yorumlar kapanış günü canlı API'den `scripts/export-archive.py` ile alındı, `src/archive/data.json` ve `public/media/` içinde duruyor. Yalnız sitede zaten görünen alanlar var; e-posta, telefon ve IP yok.
+- Üyelik, giriş, gönderi, yorum, imza ve formlar kaldırıldı. Her sayfanın üstünde kapanış duyurusu var.
+- `npm run build` düz HTML'i `out/` klasörüne üretir. Firebase Hosting'den servis edilir: `npx firebase-tools deploy --only hosting --project yalinli`.
+
+## Uygulamanın tam hâli
+
+Üyelikli, BFF'li Next.js sürümü (OTP ile giriş, gönderi, yorum, imza kampanyası) `102b719`'dan önceki commit'lerde duruyor. Arka uç: [yalinli-api](https://github.com/buraltintas/yalinli-api). Sürdürmek isteyen burak.altintas＠yahoo.com.tr adresine yazabilir.
+
+---
+
+## Eski kurulum notları
+
 Next.js frontend + BFF layer for `yalinli.org`.
 
 ## Setup
