@@ -2,7 +2,7 @@ import { dictionary } from "@/lib/i18n/dictionaries";
 import { ParkMark } from "@/components/brand/park-mark";
 import { Language } from "@/lib/types";
 import { ShellNav } from "@/components/shell-nav";
-import { CLOSURE_NOTICE } from "@/lib/archive";
+import { ClosureNoticeText } from "@/components/closure-notice-text";
 
 export async function PageShell({
   lang,
@@ -23,7 +23,7 @@ export async function PageShell({
       <div className="sticky top-0 z-30">
         <div role="status" className="bg-foreground text-background">
           <p className="mx-auto max-w-6xl px-4 py-3 text-sm leading-6">
-            {CLOSURE_NOTICE}
+            <ClosureNoticeText />
           </p>
         </div>
         <header className="border-b border-border/80 bg-background/90 backdrop-blur">
