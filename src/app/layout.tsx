@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { getLanguage } from '@/lib/i18n/dictionaries';
+import { ClosureModal } from '@/components/closure-modal';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -38,6 +39,7 @@ export default async function RootLayout({
     <html lang={lang} suppressHydrationWarning>
       <body suppressHydrationWarning>
         {children}
+        <ClosureModal />
       </body>
     </html>
   );
